@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Software Studio AI",
+    "slug": "software-studio-ai",
+    "version": "2.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.softwarestudioai.app"
+    },
+    "plugins": [
+      "react-native-webview"
+    ]
+  }
+}
